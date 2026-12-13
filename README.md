@@ -7,7 +7,8 @@ Next generation sequencing generates thousands of genetic variants, and research
 <div align="center">
   <img src="https://github.com/amamina/Variant-Interpretation-Algorithms/blob/main/pathogenicity%20score%20threshold.png?raw=true" width="700">
   <br>
-  <b>Pathogenicity score threshold</b>
+  <b>Pathogenicity score threshold
+  Image subject to copyright  © </b>
 </div>
 
 
