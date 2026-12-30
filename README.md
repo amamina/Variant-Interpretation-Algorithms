@@ -1,4 +1,7 @@
 # Variant-Interpretation-Algorithms
+
+[![DOI](https://zenodo.org/badge/github/1352157592.svg)](https://doi.org/10.5281/zenodo.25790483)
+
 **Evaluation of Computational Tools for Predicting the Impact of Missense Variants**
 
 Next generation sequencing generates thousands of genetic variants, and researchers develop various protocols with multiple parameters in order to classify them. This work shows some efforts to the computational exploration of algorithms underlying SIFT, PolyPhen-2, CADD, PROVEAN, SNP&GO, MutationAssessor, Align-GVGD, PANTHER, P-Mut, and related tools.
