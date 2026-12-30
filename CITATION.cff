@@ -1,0 +1,12 @@
+@misc{amina_ayub_2026_25790484,
+  author       = {Amina Ayub},
+  title        = {Evaluation of Computational Tools for Predicting
+                   the Impact of Missense Variants
+                  },
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {0.1.0v},
+  doi          = {10.5281/zenodo.25790484},
+  url          = {https://doi.org/10.5281/zenodo.25790484},
+}
